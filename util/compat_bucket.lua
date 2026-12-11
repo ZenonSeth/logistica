@@ -89,8 +89,7 @@ function logistica.compat_bucket_register_buckets()
     logistica.register_reservoir("cactus_pulp", "Cactus Pulp", "ethereal:bucket_cactus", "logistica_milk_liquid.png^[colorize:#697600:227")
   end
   if minetest.registered_items["elepower_dynamics:bucket_etching_acid"] then
-  logistica.register_reservoir("etching_acid", "Etching Acid", "elepower_dynamics:bucket_etching_acid",
-    "elepower_etching_acid.png", "elepower_dynamics:etching_acid_source")
+    logistica.register_reservoir("etching_acid", "Etching Acid", "elepower_dynamics:bucket_etching_acid",
+      "elepower_etching_acid.png", "elepower_dynamics:etching_acid_source")
   end
 end
-
