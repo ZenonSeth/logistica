@@ -335,7 +335,7 @@ end
 --------------------------------
 
 logistica.compat_bucket_register_buckets()
-
+logistica.compat_register_elepower_acid()
 --------------------------------
 -- Passive Supply Chest
 --------------------------------
